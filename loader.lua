@@ -1,3 +1,6 @@
+--[[
+    fuck ykiel
+--]]
 local repo = "https://raw.githubusercontent.com/Kielthienthan/NexoraHub/refs/heads/main/games/"
 
 local games = {
