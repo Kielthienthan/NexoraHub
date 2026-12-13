@@ -4,10 +4,11 @@
 local repo = "https://raw.githubusercontent.com/Kielthienthan/NexoraHub/refs/heads/main/games/"
 
 local games = {
-  [537413528] = "Babft.lua",
-  [3351674303] = "DrivingEmpire.lua",
-  [286090429] = "Aimbot.lua", --Arsenal
-  [73956553001240] = "VolleyballLegends.lua",
+    [537413528] = "Babft.lua",
+    [3351674303] = "DrivingEmpire.lua",
+    [286090429] = "Aimbot.lua", --Arsenal
+    [73956553001240] = "VolleyballLegends.lua",
+    [142823291] = "MurderMystery2.lua"
 }
 
 if not game:IsLoaded() then
