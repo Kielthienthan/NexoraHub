@@ -9,6 +9,14 @@ local games = {
     [286090429] = "Aimbot.lua", --Arsenal
     [73956553001240] = "VolleyballLegends.lua",
     [142823291] = "MurderMystery2.lua"
+    -- Blox Fruits
+    [2753915549] = "Pvp.lua", -- Sea 1
+    [85211729168715] = "Pvp.lua", -- Sea 1
+    [4442272183] = "Pvp.lua", -- Sea 2
+    [79091703265657] = "Pvp.lua", -- Sea 2
+    [7449423635] = "Pvp.lua", -- Sea 3
+    [100117331123089] = "Pvp.lua", -- Sea 3
+    }
 }
 
 if not game:IsLoaded() then
