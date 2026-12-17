@@ -6,10 +6,10 @@ local repo = "https://raw.githubusercontent.com/Kielthienthan/NexoraHub/refs/hea
 local games = {
     [537413528] = "Babft.lua",
     [3351674303] = "DrivingEmpire.lua",
-    [286090429] = "Aimbot.lua",
+    [286090429] = "Aimbot.lua", -- Arsenal
     [73956553001240] = "VolleyballLegends.lua",
     [142823291] = "MurderMystery2.lua",
-    -- Blox Fruits -- two PlaceIds per sea
+    -- Blox Fruits
     [2753915549] = "Pvp.lua", -- Sea 1
     [85211729168715] = "Pvp.lua", -- Sea 1 (alt)
     [4442272183] = "Pvp.lua", -- Sea 2
