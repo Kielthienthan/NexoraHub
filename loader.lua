@@ -77,7 +77,27 @@ if not httpGet(repo .. "nonexistent_test") then
     return warn("[NexoraHub] " .. executorName() .. " cannot make HTTP requests")
 end
 
-local env = (type(getgenv) == "function" and getgenv()) or _G
+local globalEnv
+if type(getgenv) == "function" then
+    local ok, result = pcall(getgenv)
+    if ok and type(result) == "table" then
+        globalEnv = result
+    end
+end
+
+local route = globalEnv and globalEnv.__ykiel__
+local scriptName
+if type(route) == "string" and route:match("%S") then
+    scriptName = route:match("%.lua$") and route or (route .. ".lua")
+else
+    scriptName = games[game.PlaceId]
+end
+
+if not scriptName then
+    return warn("[NexoraHub] unsupported PlaceId: " .. tostring(game.PlaceId))
+end
+
+local env = globalEnv or _G
 if env.NexoraHubLoaded == game.PlaceId then
     return warn("[NexoraHub] already loaded in this place")
 end
@@ -105,7 +125,6 @@ local function download(scriptName)
     return nil
 end
 
-local scriptName = games[game.PlaceId] or "Aimbot.lua"
 local run = download(scriptName)
 
 if not run then
